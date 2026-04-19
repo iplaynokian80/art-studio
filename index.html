@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav-menu">
+        <a href="#" class="logo">
+            <img src="img/icons/site-logo.svg" alt="">
+        </a>
+        <div class="nav-menu-items">
+            <a href="#" class="nav-menu-item">
+                <img src="img/icons/section2-ic.svg" alt="">
+            </a>
+            <a href="#" class="nav-menu-item">
+                <img src="img/icons/section3-ic.svg" alt="">
+            </a>
+            <a href="#" class="nav-menu-item">
+                <img src="img/icons/section4-ic.svg" alt="">
+            </a>
+            <a href="#" class="nav-menu-item">
+                <img src="img/icons/section5-ic.svg" alt="">
+            </a>
+            <a href="#" class="nav-menu-item">
+                <img src="img/icons/section6-ic.svg" alt="">
+            </a>
+        </div>
+    </div>
+    <div class="social-menu">
+        <a href="#" class="social-item">
+            <img src="img/icons/social-fb-ic.svg" alt="">
+        </a>
+        <a href="#" class="social-item">
+            <img src="img/icons/social-vk-ic.svg" alt="">
+        </a>
+        <a href="#" class="social-item">
+            <img src="img/icons/social-tiktok-ic.svg" alt="">
+        </a>
+        <a href="#" class="social-item">
+            <img src="img/icons/social-inst-ic.svg" alt="">
+        </a>
+    </div>
+    <div class="header">
+        <div class="header-left">
+            <div class="header-left-item header-left-darkblue"></div>
+            <div class="header-left-item header-left-red"></div>
+            <div class="header-left-item header-left-yellow"></div>
+            <div class="header-left-item header-left-lightblue"></div>
+        </div>
+        <div class="header-right">
+            <h1 class="header-title">
+                <span>Art</span> studio
+            </h1>
+            <ul class="header-right-items">
+                <li class="header-right-item">photography</li>
+                <li class="header-right-item">art</li>
+                <li class="header-right-item">design and branding</li>
+            </ul>
+        </div>
+    </div>
+    <div class="about">
+        <div class="about-content">
+            <div class="about-left">
+
+                <h2 class="about-title">
+                    Кто мы?
+                </h2>
+                <p class="about-text">
+                    Наша студия создает крдтье дизайны и брендинг. Мы делаем качественно. В числе наших клиентов крупные
+                    компании и вообще мы молодцы
+                </p>
+            </div>
+            <div class="about-right">
+                <div class="about-rect rect1"></div>
+                <div class="about-rect rect2"></div>
+                <div class="about-rect rect3"></div>
+            </div>
+        </div>
+        <div class="about-bg">
+            <p class="bg-text">
+                Знакомимся
+            </p>
+        </div>
+    </div>
+    <div class="feature">
+        <div class="feature-content">
+            <h2 class="feature-title">
+                Современный дизайн
+            </h2>
+            <p class="feature-text">
+                Разрушаем стереотипы,
+                делаем крутой дизайн и
+                создаем ШЕДЕВРЫ
+            </p>
+            <img src="img/pictures/3rd-section-img.png" alt="" class="feature-img">
+        </div>
+        <div class="feature-bg">
+            <p class="bg-text">Наша фишка</p>
+        </div>
+    </div>
+    <div class="photographer">
+        <div class="photographer-left"></div>
+        <div class="photographer-right">
+            <div class="photographer-content">
+                <h2 class="photographer-title">А еще...</h2>
+                <p class="photographer-text">
+                    У нас крутые фотографы, которые могут зделать вам фотки
+                </p>
+            </div>
+            <div class="photographer-bg">
+                <p class="bg-text">Мы полны сюрпризов</p>
+                <div class="bg-img"></div>
+            </div>
+        </div>
+    </div>
+    <div class="gallery">
+        <h2 class="gallery-title">Наше портфолио</h2>
+        <div class="gallery-body">
+            <img src="img/pictures/gallery1.png" alt="" class="gallery-item gallery-item-1">
+            <img src="img/pictures/gallery2.png" alt="" class="gallery-item gallery-item-2">
+            <img src="img/pictures/gallery3.png" alt="" class="gallery-item gallery-item-3">
+            <img src="img/pictures/gallery4.png" alt="" class="gallery-item gallery-item-4">
+            <img src="img/pictures/gallery5.png" alt="" class="gallery-item gallery-item-5">
+            <img src="img/pictures/gallery6.png" alt="" class="gallery-item gallery-item-6">
+            <img src="img/pictures/gallery7.png" alt="" class="gallery-item gallery-item-7">
+        </div>
+    </div>
+    <div class="contacts">
+        <div class="contacts-left"></div>
+        <div class="contacts-middle">
+            <h2 class="contacts-title">Связаться с нами</h2>
+            <form action="" class="contacts-form">
+                <label for="name" class="contacts-label">Имя</label>
+                <input type="text" class="contacts-input" id="name" placeholder="Иван Иванов">
+                <label for="mail" class="contacts-label">Почта</label>
+                <input type="email" class="contacts-input" id="mail" placeholder="example@mail.ru">
+                <label for="is-company" class="contacts-label">Вид юр.лица</label>
+                <select name="is-company" id="is-company" class="contacts-select">
+                    <option value="yes">Да, мы компания</option>
+                    <option value="no">Нет, я физ.лицо</option>
+                </select>
+                <label for="agreement" class="contacts-label">Согласие на обработку данных</label>
+                <input type="checkbox" name="agreement" id="agreement" class="contacts-checkbox">
+                <button type="submit" class="contacts-btn">Отправить форму</button>
+            </form>
+        </div>
+        <div class="contacts-right"></div>
+    </div>
+</body>
+
+</html>
